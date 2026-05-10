@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**the-elka/the-elka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  
+<img width="70%" height="50%" alt=nya src="https://iili.io/BDz9Pf9.md.png" />
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+𓆩 ִ ࿙࿚࿙ ֟𝅄 ࿙࿚࿚ ࿚࿙࿚ ִ 𓆪
+
+⠀
+
+⫰⫰ ⠀࿙࿙ ⠀⠀𝅄   𝖧E⠀/⠀𝖧IM ⠀ⵔ𝖭Ⅼ𝝪   𝅄 ⁝⠀:⠀⠀┈۫
+
+𝅄⠀⠀⠀︶⠀⠀ოׄყ ⠀𝘁͜𝗀 ⠀: ⠀ **@PA37POM**
+
+𝗉͜l𝗲𝗮𝗌ׄ͜𝗲⠀**𝖣𝖭I**⠀𝗶ƒ⠀𝗶'ო⠀n𝗈𝘁⠀𝘁͜һ𝗲⠀ƒ𝗶𝗿𝗌𝘁͜⠀𝘁𝗈 c𝗈n𝘁ac𝘁͜⠀
+
+⠀
+
+𝅄 ⠀ ─۫─͟͟𝅄⠀⠀┆⠀ʚ ꨓ ɞ⠀┆⠀ ─۫─۫ ⠀ 𝅄
+
+<img width="60%" height="50%" alt=nya src="https://iili.io/BDzfDMv.md.png" />
