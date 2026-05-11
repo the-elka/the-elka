@@ -18,4 +18,4 @@
 
 𝅄 ⠀ ─۫─͟͟𝅄⠀⠀┆⠀ʚ ꨓ ɞ⠀┆⠀ ─۫─۫ ⠀ 𝅄
 
-<img width="60%" height="50%" alt=nya src="https://iili.io/BDzfDMv.md.png" />
+<img width="70%" height="50%" alt=nya src="https://iili.io/BDzfDMv.md.png" />
