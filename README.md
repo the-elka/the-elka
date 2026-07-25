@@ -13,6 +13,7 @@
 𝅄⠀⠀⠀︶⠀⠀ოׄყ ⠀𝘁͜𝗀 ⠀: ⠀ **@PA37POM**
 
 𝗉͜l𝗲𝗮͜se ,  be  c𝗮ׄ͜𝗿𝗲ƒ𝘂ׄ͜l  w𝗶𝘁һ  𝗶n𝘁erac𝘁͜𝗶ng
+
 so/sx 6w5 ; 648 ; lvef²⁴²³ ; lii ; melancholic-choleric ; true neutral ; R/L/oa[I] ; gold
 
 ⠀
