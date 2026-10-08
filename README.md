@@ -16,7 +16,7 @@
 
 ⪩͜͡ . ━ֺ━━ִ━ֺ━ִ━━ֺ━ִ . ⪨
 
-so/sx 6w5 ; 648 ; lvef²⁴²³ ; lii ; melancholic-choleric ;
+so/sx 6w5 ; 641 ; lvef²⁴²³ ; lii ; melancholic-choleric ;
 
 true neutral ; R/L/oa[I] ; gold
 
